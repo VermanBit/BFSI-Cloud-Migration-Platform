@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Spark
+metastore_db/
+derby.log
+spark-warehouse/
+*.crc
+_SUCCESS
+
+# Local pipeline outputs
+output/
+tmp/
+temp/
+*.parquet/
+
+# Local command-line tools
+.tools/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local secrets and environment files
+.env
+.env.*
+*.key
+*.pem
